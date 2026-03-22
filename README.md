@@ -1,2 +1,4 @@
-# k_on
-небольшая история о японских старшеклассницах
+#Hello everyone#
+
+*is samll project for fun,made on real life story*
+
